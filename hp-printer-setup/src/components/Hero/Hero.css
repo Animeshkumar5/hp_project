@@ -1,0 +1,56 @@
+.hero-section {
+  padding: 80px 0;
+  text-align: center;
+  background: linear-gradient(180deg, #fff 0%, #f0f9ff 100%);
+  width: 100%; /* Ensure it fits */
+}
+
+.hero-title {
+  font-size: 3.5rem; /* Desktop size */
+  font-weight: 800;
+  margin-bottom: 20px;
+  line-height: 1.2;
+  color: var(--secondary);
+}
+
+.hero-desc {
+  font-size: 1.25rem;
+  color: var(--text-light);
+  max-width: 600px;
+  margin: 0 auto 40px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap; /* Allow buttons to wrap if needed */
+}
+
+/* --- MOBILE FIXES --- */
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 50px 0; /* Less padding on mobile */
+  }
+
+  .hero-title {
+    font-size: 2rem; /* Drastically smaller for mobile */
+    padding: 0 10px; /* Prevent text touching edges */
+  }
+
+  .hero-desc {
+    font-size: 1rem;
+    padding: 0 15px;
+  }
+
+  .hero-buttons {
+    flex-direction: column; /* Stack buttons vertically */
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  .hero-buttons .btn-primary {
+    width: 100%; /* Full width buttons */
+    text-align: center;
+  }
+}

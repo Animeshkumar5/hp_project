@@ -1,0 +1,139 @@
+/* src/components/Home/PrinterGrid.css */
+
+.printer-section {
+  padding: 80px 0;
+  background-color: #f8fafc; /* Very light blue-grey background */
+}
+
+.section-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+.section-subtitle {
+  color: var(--primary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.printer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* --- CARD DESIGN --- */
+.printer-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  transition: all 0.3s ease;
+  border: 1px solid #edf2f7;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.printer-card:hover {
+  transform: translateY(-8px); /* Lifts up on hover */
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  border-color: var(--primary);
+}
+
+/* Image Area */
+.printer-image-wrap {
+  height: 200px;
+  padding: 20px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.printer-img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain; /* Ensures the whole printer is visible */
+  transition: transform 0.3s ease;
+}
+
+.printer-card:hover .printer-img {
+  transform: scale(1.05); /* Zoom effect on image */
+}
+
+/* Content Area */
+.printer-content {
+  padding: 25px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.printer-tag {
+  background: #e6fffa;
+  color: #047857;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+  width: fit-content;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  background-color: #047857;
+  border-radius: 50%;
+}
+
+.printer-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--secondary);
+  margin-bottom: 8px;
+}
+
+.printer-desc {
+  font-size: 0.9rem;
+  color: #718096;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.card-btn {
+  margin-top: auto;
+  width: 100%;
+  padding: 12px;
+  background: white;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.card-btn:hover {
+  background: var(--primary);
+  color: white;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .printer-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    padding: 0 10px;
+  }
+}

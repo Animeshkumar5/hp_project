@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+:root {
+  --primary: #0096D6;
+  --primary-dark: #0077aa;
+  --secondary: #2d3748;
+  --bg-light: #f7fafc;
+  --text-main: #1a202c;
+  --text-light: #718096;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Crucial for responsiveness */
+  font-family: 'Inter', sans-serif;
+}
+
+html, body {
+  overflow-x: hidden; /* Stops the side-scrolling issue */
+  width: 100%;
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+/* Responsive Container */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px; /* Safe space on sides */
+}
+
+/* Mobile Container Adjustment */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px; /* Slightly tighter on phones */
+  }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+}
+/* --- BUTTON STYLES (Add this to the bottom) --- */
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 12px 30px;
+  border-radius: 50px; /* Modern pill shape */
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: 2px solid var(--primary);
+  cursor: pointer;
+  display: inline-flex; /* Keeps text centered */
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+  transform: translateY(-2px); /* Slight lift effect */
+  box-shadow: 0 4px 12px rgba(0, 150, 214, 0.3);
+  color: white;
+}
